@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Personal portfolio of Aarav Mehta, a Computer Science Engineering student specializing in C++, Python, JavaScript, React, and modern web systems."
+  />
+  <title>Aarav Mehta | Computer Science Engineering Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Background Ambient Effects -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo" aria-label="Aarav Mehta Home">
+        <span class="logo-bracket">&lt;</span>Aarav<span class="logo-accent">.dev</span><span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#achievements" class="nav-link">Achievements</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to SWE Internships &amp; Collaborations</span>
+          </div>
+
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-title">Aarav Mehta</h1>
+          <h2 class="hero-subtitle">
+            Computer Science Engineering Student &amp;
+            <span class="typing-text" id="typing-text">Full-Stack Developer</span><span class="cursor" aria-hidden="true">|</span>
+          </h2>
+
+          <p class="hero-tagline">
+            Building fast, scalable software and intuitive web experiences with
+            <strong>C++</strong>, <strong>Python</strong>, <strong>JavaScript</strong>, and <strong>React</strong>.
+            Passionate about algorithms, systems engineering, and clean UI architecture.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-value">3.9/4.0</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-value">15+</span>
+              <span class="stat-label">Projects Built</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+              <span class="stat-value">400+</span>
+              <span class="stat-label">DSA Problems</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="code-card" aria-label="Developer profile code snippet">
+            <div class="code-card-header">
+              <div class="window-dots" aria-hidden="true">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <span class="code-filename">profile.js</span>
+            </div>
+            <pre class="code-body"><code><span class="tk-kw">const</span> <span class="tk-var">engineer</span> <span class="tk-op">=</span> {
+  <span class="tk-prop">name</span>: <span class="tk-str">"Aarav Mehta"</span>,
+  <span class="tk-prop">degree</span>: <span class="tk-str">"B.Tech CSE (2023–2027)"</span>,
+  <span class="tk-prop">languages</span>: [<span class="tk-str">"C++"</span>, <span class="tk-str">"Python"</span>, <span class="tk-str">"JS"</span>],
+  <span class="tk-prop">frontend</span>: [<span class="tk-str">"HTML"</span>, <span class="tk-str">"CSS"</span>, <span class="tk-str">"React"</span>],
+  <span class="tk-prop">focus</span>: <span class="tk-str">"Systems &amp; Full-Stack Web"</span>,
+  <span class="tk-fn">solveProblem</span>(<span class="tk-arg">challenge</span>) {
+    <span class="tk-kw">return</span> <span class="tk-str">`Clean, tested, O(n log n)`</span>;
+  }
+};</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01. About Me</span>
+          <h2 class="section-title">Education &amp; Career Interests</h2>
+          <p class="section-subtitle">
+            Bridging strong computer science fundamentals with practical software engineering.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <h3>Education</h3>
+            <div class="edu-item">
+              <div class="edu-header">
+                <h4>B.Tech in Computer Science &amp; Engineering</h4>
+                <span class="edu-year">2023 – 2027</span>
+              </div>
+              <p class="edu-school">National Institute of Technology • CGPA: 3.9 / 4.0</p>
+              <p class="edu-desc">
+                Focused on core computer science theory and hands-on systems development.
+              </p>
+              <div class="coursework">
+                <span class="pill">Data Structures &amp; Algorithms</span>
+                <span class="pill">Operating Systems</span>
+                <span class="pill">DBMS</span>
+                <span class="pill">Computer Networks</span>
+                <span class="pill">Object-Oriented Design</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Career Interests</h3>
+            <p class="about-text">
+              I am passionate about designing resilient software systems and crafting responsive,
+              accessible user interfaces. My goal is to work at the intersection of
+              <strong>Full-Stack Web Engineering</strong> and <strong>Performance-Critical Systems</strong>.
+            </p>
+            <ul class="interest-list">
+              <li>
+                <span class="interest-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Full-Stack Development:</strong> Building end-to-end web applications with React, modern JavaScript, and clean RESTful architectures.
+                </div>
+              </li>
+              <li>
+                <span class="interest-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Algorithms &amp; Systems:</strong> Writing memory-efficient C++ and Python solutions for real-time computation and developer tooling.
+                </div>
+              </li>
+              <li>
+                <span class="interest-dot" aria-hidden="true"></span>
+                <div>
+                  <strong>Open Source &amp; Hackathons:</strong> Rapidly prototyping impactful products in collaborative, fast-paced engineering teams.
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS SECTION -->
+    <section id="skills" class="skills section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02. Technical Skills</span>
+          <h2 class="section-title">Core Technologies</h2>
+          <p class="section-subtitle">
+            Languages, frameworks, and web standards I use to bring ideas to life.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- C++ -->
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <div class="skill-badge badge-cpp">C++</div>
+              <span class="skill-level">Advanced</span>
+            </div>
+            <h3>C++</h3>
+            <p>STL, memory management, object-oriented design, and competitive programming.</p>
+            <div class="progress-track" aria-label="C++ proficiency 90%">
+              <div class="progress-fill" data-width="90%"></div>
+            </div>
+          </article>
+
+          <!-- Python -->
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <div class="skill-badge badge-py">Py</div>
+              <span class="skill-level">Advanced</span>
+            </div>
+            <h3>Python</h3>
+            <p>Scripting, automation, backend APIs, data processing, and algorithmic problem solving.</p>
+            <div class="progress-track" aria-label="Python proficiency 88%">
+              <div class="progress-fill" data-width="88%"></div>
+            </div>
+          </article>
+
+          <!-- JavaScript -->
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <div class="skill-badge badge-js">JS</div>
+              <span class="skill-level">Advanced</span>
+            </div>
+            <h3>JavaScript (ES6+)</h3>
+            <p>Asynchronous programming, DOM manipulation, modular architecture, and state logic.</p>
+            <div class="progress-track" aria-label="JavaScript proficiency 92%">
+              <div class="progress-fill" data-width="92%"></div>
+            </div>
+          </article>
+
+          <!-- HTML -->
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <div class="skill-badge badge-html">H5</div>
+              <span class="skill-level">Expert</span>
+            </div>
+            <h3>HTML5</h3>
+            <p>Semantic markup, web accessibility (WCAG), SEO-friendly structure, and forms.</p>
+            <div class="progress-track" aria-label="HTML5 proficiency 95%">
+              <div class="progress-fill" data-width="95%"></div>
+            </div>
+          </article>
+
+          <!-- CSS -->
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <div class="skill-badge badge-css">C3</div>
+              <span class="skill-level">Advanced</span>
+            </div>
+            <h3>CSS3</h3>
+            <p>Flexbox, CSS Grid, responsive design, custom properties, and smooth animations.</p>
+            <div class="progress-track" aria-label="CSS3 proficiency 90%">
+              <div class="progress-fill" data-width="90%"></div>
+            </div>
+          </article>
+
+          <!-- React -->
+          <article class="skill-card reveal">
+            <div class="skill-top">
+              <div class="skill-badge badge-react">Re</div>
+              <span class="skill-level">Intermediate+</span>
+            </div>
+            <h3>React</h3>
+            <p>Functional components, custom hooks, state management, and reusable UI systems.</p>
+            <div class="progress-track" aria-label="React proficiency 85%">
+              <div class="progress-fill" data-width="85%"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="projects section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">03. Projects</span>
+          <h2 class="section-title">Featured Work</h2>
+          <p class="section-subtitle">
+            Three selected projects demonstrating systems thinking, algorithms, and frontend craft.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <div class="project-header">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+              <span class="project-type">Web App</span>
+            </div>
+            <h3 class="project-title">AlgoViz Studio</h3>
+            <p class="project-desc">
+              An interactive algorithm and data structure visualizer supporting real-time step-by-step
+              execution of Dijkstra's shortest path, A* search, Merge Sort, and AVL tree rotations with
+              adjustable playback speed.
+            </p>
+            <div class="project-tags">
+              <span>React</span>
+              <span>JavaScript</span>
+              <span>CSS3</span>
+              <span>HTML5</span>
+            </div>
+            <div class="project-footer">
+              <button
+                class="project-link-btn"
+                data-project="algoviz"
+                type="button"
+              >
+                View Details
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-header">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </div>
+              <span class="project-type">Systems Tool</span>
+            </div>
+            <h3 class="project-title">CodePulse Benchmarker</h3>
+            <p class="project-desc">
+              A lightweight CLI and web dashboard for benchmarking C++ and Python solutions against
+              custom test suites. Tracks execution time, peak memory footprint, and asymptotic
+              complexity trends across input sizes.
+            </p>
+            <div class="project-tags">
+              <span>C++</span>
+              <span>Python</span>
+              <span>JavaScript</span>
+              <span>CSS3</span>
+            </div>
+            <div class="project-footer">
+              <button
+                class="project-link-btn"
+                data-project="codepulse"
+                type="button"
+              >
+                View Details
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div class="project-header">
+              <div class="project-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                </svg>
+              </div>
+              <span class="project-type">Productivity</span>
+            </div>
+            <h3 class="project-title">DevTrack Workspace</h3>
+            <p class="project-desc">
+              A responsive Kanban and sprint planner built for student engineering teams. Features
+              drag-and-drop task boards, Pomodoro focus timers, local storage persistence, and
+              keyboard-first navigation shortcuts.
+            </p>
+            <div class="project-tags">
+              <span>React</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-footer">
+              <button
+                class="project-link-btn"
+                data-project="devtrack"
+                type="button"
+              >
+                View Details
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <line x1="10" y1="14" x2="21" y2="3"></line>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. ACHIEVEMENTS SECTION -->
+    <section id="achievements" class="achievements section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04. Achievements</span>
+          <h2 class="section-title">Certifications &amp; Hackathons</h2>
+          <p class="section-subtitle">
+            Continuous learning, competitive engineering, and verified technical credentials.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="achievement-column reveal">
+            <h3 class="column-heading">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+              Hackathon Participation
+            </h3>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-year">2026</span>
+                <h4>Smart India Hackathon — National Finalist</h4>
+                <p>
+                  Led a 4-member team to build an offline-first campus emergency routing web app
+                  using React and graph pathfinding in 36 hours.
+                </p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-year">2025</span>
+                <h4>CodeFest University Hackathon — 1st Runner Up</h4>
+                <p>
+                  Developed an automated Python &amp; C++ code-review assistant that flags memory
+                  leaks and time-complexity bottlenecks.
+                </p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-year">2024</span>
+                <h4>BuildForWeb 24-Hour Sprint — Best UI Award</h4>
+                <p>
+                  Designed and shipped an accessible study-planner interface recognized for clean
+                  responsive typography and zero-dependency performance.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="achievement-column reveal">
+            <h3 class="column-heading">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+              Certifications
+            </h3>
+
+            <div class="cert-list">
+              <div class="cert-card">
+                <div class="cert-meta">
+                  <span class="cert-issuer">Meta / Coursera</span>
+                  <span class="cert-date">2026</span>
+                </div>
+                <h4>Front-End Developer Professional Certificate</h4>
+                <p>Advanced React patterns, semantic HTML5, responsive CSS, and UI testing.</p>
+              </div>
+
+              <div class="cert-card">
+                <div class="cert-meta">
+                  <span class="cert-issuer">University of Michigan</span>
+                  <span class="cert-date">2025</span>
+                </div>
+                <h4>Python for Everybody Specialization</h4>
+                <p>Data structures, web scraping, APIs, and relational database integration.</p>
+              </div>
+
+              <div class="cert-card">
+                <div class="cert-meta">
+                  <span class="cert-issuer">Stanford Online</span>
+                  <span class="cert-date">2024</span>
+                </div>
+                <h4>Algorithms &amp; Data Structures</h4>
+                <p>Divide-and-conquer, graph search, dynamic programming, and greedy algorithms.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05. Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">
+            Have an internship opportunity, project idea, or just want to say hello? Reach out anytime.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <h3>Direct Contact</h3>
+              <p class="contact-desc">
+                I'm currently looking for Software Engineering internships and open-source
+                collaborations. My inbox is always open!
+              </p>
+
+              <div class="email-box">
+                <div>
+                  <span class="email-label">Email Address</span>
+                  <a href="mailto:aarav.mehta.cse@example.com" class="email-address" id="email-text">
+                    aarav.mehta.cse@example.com
+                  </a>
+                </div>
+                <button class="copy-btn" id="copy-email-btn" type="button" aria-label="Copy email address">
+                  Copy
+                </button>
+              </div>
+
+              <div class="social-section">
+                <span class="email-label">Social Profiles</span>
+                <div class="social-links">
+                  <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Profile">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                    </svg>
+                    <span>GitHub</span>
+                  </a>
+
+                  <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn Profile">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                      <rect x="2" y="9" width="4" height="12"></rect>
+                      <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                    <span>LinkedIn</span>
+                  </a>
+
+                  <a href="https://x.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X / Twitter Profile">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"></path>
+                    </svg>
+                    <span>Twitter / X</span>
+                  </a>
+
+                  <a href="https://leetcode.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LeetCode Profile">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <polyline points="16 18 22 12 16 6"></polyline>
+                      <polyline points="8 6 2 12 8 18"></polyline>
+                    </svg>
+                    <span>LeetCode</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              Send Message
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p class="footer-copy">&copy; <span id="year">2026</span> Aarav Mehta. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-content">
+      <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">&times;</button>
+      <span class="section-tag" id="modal-type">Project</span>
+      <h3 id="modal-title">Project Title</h3>
+      <p id="modal-desc" class="modal-desc"></p>
+      <div class="modal-highlights">
+        <h4>Key Highlights</h4>
+        <ul id="modal-list"></ul>
+      </div>
+      <div class="project-tags" id="modal-tags"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
